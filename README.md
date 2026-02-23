@@ -1,4 +1,4 @@
-# 💫 Hii
+# Hello there 👋 Vipul Palkar here
 Software Engineering student focused on building scalable and impactful applications, with a strong interest in solving real-world problems and turning ideas into practical products. Currently exploring modern web development and AI-powered systems, and also a passionate music producer 🎧 — always learning, always building<br>
 
 
